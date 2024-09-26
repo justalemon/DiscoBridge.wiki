@@ -1,6 +1,6 @@
 > Please note that all of the convars need to be set before starting DiscoBridge
 
-# General
+# Required
 
 ## discord_token
 
@@ -8,6 +8,8 @@
 * Default: (empty)
 
 The Discord token that will be used for the bot.
+
+# Optional
 
 ## discord_guild
 
