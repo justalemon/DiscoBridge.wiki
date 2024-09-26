@@ -1,0 +1,1 @@
+The resource does not has exports
