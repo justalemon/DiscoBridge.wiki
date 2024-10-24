@@ -18,14 +18,14 @@ The Discord guild that will be used to fetch permissions and setting up ACEs.
 
 # Optional
 
-## discord_chat
+## discord_channel_chat
 
 * Type: int
 * Default: (empty)
 
 The Discord channel where the chat messages will be sent to.
 
-## discord_console
+## discord_channel_console
 
 * Type: int
 * Default: (empty)
