@@ -9,12 +9,16 @@
 
 The Discord token that will be used for the bot.
 
+If the token is invalid or is missing, the resource will be stopped.
+
 ## discord_guild
 
 * Type: int
 * Default: (empty)
 
 The Discord guild that will be used to fetch permissions and setting up ACEs.
+
+If the id is invalid, missing or the server does not exists, the resource will be stopped.
 
 # Optional
 
