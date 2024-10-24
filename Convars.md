@@ -9,14 +9,14 @@
 
 The Discord token that will be used for the bot.
 
-# Optional
-
 ## discord_guild
 
 * Type: int
 * Default: (empty)
 
 The Discord guild that will be used to fetch permissions and setting up ACEs.
+
+# Optional
 
 ## discord_chat
 
