@@ -77,3 +77,10 @@ set discord_roles {
     "1171563963071336529": "group.moderator"
 }
 ```
+
+## discord_whitelist_enabled
+
+* Type: boolean (0 or 1)
+* Default: 0
+
+Whether the server will allow players based on whether they have joined the Discord server or not.
