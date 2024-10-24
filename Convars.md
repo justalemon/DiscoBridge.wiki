@@ -32,7 +32,7 @@ The Discord channel where the chat messages will be sent to.
 
 The Discord channel where the selected console channels will be sent to.
 
-## discord_consolechannels
+## discord_console_channels
 
 * Type: array[string]
 * Default: (empty)
@@ -44,7 +44,7 @@ The Console Channel is what appears before each logging line. For example, if yo
 Here is an example:
 
 ```
-set discord_consolechannels ["resources", "svadhesive", "citizen-server-impl", "c-scripting-core"]
+set discord_console_channels ["resources", "svadhesive", "citizen-server-impl", "c-scripting-core"]
 ```
 
 Some known channels:
@@ -55,7 +55,7 @@ Some known channels:
 * `c-scripting-core`: Server Scripts being loaded
 * `script:NAME`: The print messages of a specific resource, where NAME is the name of the resource
 
-## discord_consoleassets
+## discord_console_assets
 
 * Type: boolean (0 or 1)
 * Default: 0
