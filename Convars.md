@@ -2,7 +2,7 @@
 
 # Required
 
-## discord_token
+## discobridge_token
 
 * Type: string
 * Default: (empty)
@@ -11,7 +11,7 @@ The Discord token that will be used for the bot.
 
 If the token is invalid or is missing, the resource will be stopped.
 
-## discord_guild
+## discobridge_guild
 
 * Type: int
 * Default: (empty)
@@ -22,21 +22,21 @@ If the id is invalid, missing or the server does not exists, the resource will b
 
 # Optional
 
-## discord_channel_chat
+## discobridge_channel_chat
 
 * Type: int
 * Default: (empty)
 
 The Discord channel where the chat messages will be sent to.
 
-## discord_channel_console
+## discobridge_channel_console
 
 * Type: int
 * Default: (empty)
 
 The Discord channel where the selected console channels will be sent to.
 
-## discord_console_channels
+## discobridge_console_channels
 
 * Type: array[string]
 * Default: (empty)
@@ -48,7 +48,7 @@ The Console Channel is what appears before each logging line. For example, if yo
 Here is an example:
 
 ```
-set discord_console_channels ["resources", "svadhesive", "citizen-server-impl", "c-scripting-core"]
+set discobridge_console_channels ["resources", "svadhesive", "citizen-server-impl", "c-scripting-core"]
 ```
 
 Some known channels:
@@ -59,14 +59,14 @@ Some known channels:
 * `c-scripting-core`: Server Scripts being loaded
 * `script:NAME`: The print messages of a specific resource, where NAME is the name of the resource
 
-## discord_console_assets
+## discobridge_console_assets
 
 * Type: boolean (0 or 1)
 * Default: 0
 
 Whether the oversized asset warnings should be sent to the console logs channel.
 
-## discord_roles
+## discobridge_roles
 
 * Type: dict[str, str]
 * Default: (empty)
@@ -76,13 +76,13 @@ The Discord roles that will be synced to specific ACL groups. The key is the id 
 Here is an example:
 
 ```
-set discord_roles {
+set discobridge_roles {
     "1171563918209073263": "group.admin",
     "1171563963071336529": "group.moderator"
 }
 ```
 
-## discord_whitelist_enabled
+## discobridge_whitelist_enabled
 
 * Type: boolean (0 or 1)
 * Default: 0
